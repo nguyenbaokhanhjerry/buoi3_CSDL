@@ -266,15 +266,25 @@ SELECT *
 FROM worker
 WHERE birthday + 20 > year;
 
--- 5. Công nhân có năm sinh 1945, 1940, 1948
+-- 5. Công nhân có năm sinh 1945, 1940, 1948 
+-- Cách 1
+SELECT *
+FROM worker
+WHERE birthday IN (1945, 1940, 1948);
+-- Cách 2
 SELECT *
 FROM worker
 WHERE birthday IN (1945, 1940, 1948);
 
--- 6. Công trình có chi phí từ 200 đến 500 triệu
+-- 6. Công trình có chi phí từ 200 đến 500 triệu 
+-- Cách 1
 SELECT *
 FROM building
 WHERE cost >= 200 AND cost <= 500;
+-- Cách 2
+SELECT *
+FROM building
+WHERE cost BETWEEN 200 AND 500;
 
 -- 7. Tìm kiến trúc sư có họ là "nguyen"
 SELECT *
